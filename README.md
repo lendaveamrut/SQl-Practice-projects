@@ -1,4 +1,4 @@
 # SQl-Practice-projects
 SQL practice projects real world
 <br>
-Author- Amrut Lendave
+Author- Amrut Lendave 1
